@@ -1,0 +1,8 @@
+{
+  "redirects": [
+    { "source": "/staff", "destination": "https://the-tyre-station-dealer-management.vercel.app/#/login", "permanent": false },
+    { "source": "/staff/", "destination": "https://the-tyre-station-dealer-management.vercel.app/#/login", "permanent": false },
+    { "source": "/Staff", "destination": "https://the-tyre-station-dealer-management.vercel.app/#/login", "permanent": false },
+    { "source": "/STAFF", "destination": "https://the-tyre-station-dealer-management.vercel.app/#/login", "permanent": false }
+  ]
+}
