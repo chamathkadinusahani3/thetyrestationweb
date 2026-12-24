@@ -231,7 +231,7 @@ export function Footer() {
         </div>
 
         {/* Bottom Bar */}
-        <div className="flex flex-col md:flex-row items-center justify-between space-y-4 md:space-y-0">
+        <div className="flex flex-col md:flex-row items-center justify-between space-y-4 md:space-y-0 md:pr-24">
           <motion.p
             initial={{ opacity: 0 }}
             whileInView={{ opacity: 1 }}
@@ -245,7 +245,7 @@ export function Footer() {
             initial={{ opacity: 0 }}
             whileInView={{ opacity: 1 }}
             viewport={{ once: true }}
-            className="flex items-center space-x-6"
+            className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2"
           >
             {['Privacy Policy', 'Terms of Service', 'Cookie Policy'].map(item => (
               <motion.a
@@ -257,6 +257,15 @@ export function Footer() {
                 {item}
               </motion.a>
             ))}
+            {/* Staff sign-in (dealer management system) */}
+            <motion.a
+              href="https://the-tyre-station-dealer-management.vercel.app/#/login"
+              rel="nofollow"
+              whileHover={{ scale: 1.05 }}
+              className="text-white/40 hover:text-yellow-400 text-sm transition-colors"
+            >
+              Staff
+            </motion.a>
           </motion.div>
         </div>
       </div>
