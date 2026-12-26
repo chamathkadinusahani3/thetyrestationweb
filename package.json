@@ -3,14 +3,11 @@
   "version": "0.0.1",
   "private": true,
   "type": "module",
-  "homepage": "https://chamathkadinusahani3.github.io/thetyrestationweb",
   "scripts": {
     "dev": "npx vite",
     "build": "npx vite build",
     "lint": "eslint . --ext .js,.jsx,.ts,.tsx",
-    "preview": "npx vite preview",
-    "predeploy": "npm run build",
-    "deploy": "gh-pages -d dist"
+    "preview": "npx vite preview"
   },
   "dependencies": {
     "@react-google-maps/api": "^2.20.7",
